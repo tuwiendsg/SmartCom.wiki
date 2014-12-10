@@ -3,6 +3,8 @@
 **SmartCom** 
 
 * [Architecture](Architecture)
+* [First Steps](First-Steps)
+* [Hello World](Hello-World)
 
 **Communication as a Service** 
 
