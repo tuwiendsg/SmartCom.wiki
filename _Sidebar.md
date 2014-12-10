@@ -3,8 +3,10 @@
 **SmartCom** 
 
 * [Architecture](Architecture)
-* [First Steps](First-Steps)
-* [Hello World](Hello-World)
+* Usage
+    * [First Steps](First-Steps)
+    * [Hello World](Hello-World)
+    * [Custom Adapters](Custom-Adapters)
 * [License](License)
 
 **Communication as a Service** 
