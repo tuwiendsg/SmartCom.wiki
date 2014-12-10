@@ -11,6 +11,8 @@ Welcome to the SmartCom wiki!
 
 [Hello World](Hello-World)
 
+[Custom Adapters](Custom-Adapters)
+
 ## Communication as a Service
 [Communication as a Service](CaaS)
 
