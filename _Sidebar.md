@@ -5,6 +5,7 @@
 * [Architecture](Architecture)
 * [First Steps](First-Steps)
 * [Hello World](Hello-World)
+* [License](License)
 
 **Communication as a Service** 
 
