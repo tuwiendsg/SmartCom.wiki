@@ -4,6 +4,8 @@ Welcome to the SmartCom wiki!
 
 [Architecture](Architecture)
 
-[First Steps](https://github.com/tuwiendsg/SmartCom/wiki/First-Steps)
+[First Steps](First-Steps)
 
-[Communication as a Service](https://github.com/tuwiendsg/SmartCom/wiki/CaaS)
+[Communication as a Service](CaaS)
+
+[License](License)
