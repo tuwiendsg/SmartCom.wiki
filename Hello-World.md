@@ -2,7 +2,7 @@ The following Listing describes how to implement a "hello world" program with Sm
 
     public class HelloWorldDemo implements NotificationCallback {
     
-        public static SmartCom helloWorld(String email) throws Exception {
+        public void helloWorld(String email) throws Exception {
     
             //initialize peerAuthenticationCallback
             //initialize peerInfoCallback
@@ -20,7 +20,7 @@ The following Listing describes how to implement a "hello world" program with Sm
             Communication communication = smartCom.getCommunication();
     
             //register the notification callback API
-            communication.registerNotificationCallback(new HelloWorldDemo());
+            communication.registerNotificationCallback(this);
     
             //register the input handler (pulls every second)
             communication.addPullAdapter(
@@ -33,14 +33,12 @@ The following Listing describes how to implement a "hello world" program with Sm
                             .setType("TASK")
                             .setSubtype("REQUEST")
                             .setReceiverId(peerId)
-                            .setSenderId(Identifier.component("DEMO"))
+                            .setSenderId(this.id)
                             .setContent("Hello World!");
             Message msg = builder.create();
     
             //send the message
             communication.send(msg);
-    
-            return smartCom;
         }
     
         public void notify(Message message) {
