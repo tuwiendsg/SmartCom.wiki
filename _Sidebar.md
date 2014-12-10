@@ -7,6 +7,7 @@
     * [First Steps](First-Steps)
     * [Hello World](Hello-World)
     * [Custom Adapters](Custom-Adapters)
+    * [Message Information REST API](Message-Information-REST-API)
 * [License](License)
 
 **Communication as a Service** 
