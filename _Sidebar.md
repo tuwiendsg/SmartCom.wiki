@@ -1,5 +1,11 @@
 * [Home](.)
 
+**SmartCom** 
+
+* [Architecture](Architecture)
+
+**Communication as a Service** 
+
 * [Peer Manager](Peer-Manager)
     * Public APIs
         * [Peer API](Peer-API)
