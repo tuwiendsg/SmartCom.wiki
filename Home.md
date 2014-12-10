@@ -11,6 +11,8 @@ SmartCom provides communication functionality between a Hybrid Diversity-Aware C
 
 [Custom Adapters](Custom-Adapters)
 
+[Message Information REST API](Message-Information-REST-API)
+
 ## Communication as a Service
 [Communication as a Service](CaaS)
 
