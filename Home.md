@@ -16,5 +16,7 @@ SmartCom provides communication functionality between a Hybrid Diversity-Aware C
 ## Communication as a Service
 [Communication as a Service](CaaS)
 
+## Technical Report
+[technical-report.pdf](https://github.com/tuwiendsg/SmartCom/blob/master/doc/technical-report.pdf)
 ## License
 [License](License)
